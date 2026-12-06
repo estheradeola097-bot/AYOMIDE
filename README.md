@@ -4,10 +4,12 @@ Am a data analyst. I love helping business or hospitals make informed decisions.
     <img width="1068" height="1448" alt="file_0000000074188210be5d8bb019ca31e3" src="https://github.com/user-attachments/assets/bfae0a39-db4f-433a-8857-eca17e2a3729" />
 Tools
 Data presentation tools
+
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
 Data visualisation tools
+
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?styla=for-the-badge&logo=tableau&logoColor=white)
 
