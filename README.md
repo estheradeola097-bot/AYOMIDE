@@ -1,6 +1,6 @@
 # AyomideAdeola
 A junior data analyst
-<img width="960" height="1008" alt="file_0000000074188210be5d8bb019ca31e3" src="https://github.com/user-attachments/assets/bfae0a39-db4f-433a-8857-eca17e2a3729" />
+<img width="1068" height="1448" alt="file_0000000074188210be5d8bb019ca31e3" src="https://github.com/user-attachments/assets/bfae0a39-db4f-433a-8857-eca17e2a3729" />
 
 A junior data analyst turning raw data, messy data into decisions. 
 The tools i use for receiving and cleaning of data are;
