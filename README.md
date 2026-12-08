@@ -2,7 +2,7 @@
 About Me 
 Am a data analyst. I love helping business or hospitals make informed decisions. I specialize in Excel, Power BI, Tableau and SQL.I turn messy data, into decision making
     <img width="1068" height="1448" alt="file_0000000074188210be5d8bb019ca31e3" src="https://github.com/user-attachments/assets/bfae0a39-db4f-433a-8857-eca17e2a3729" />
-Tools
+
 Data presentation tools
 
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white)
